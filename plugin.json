@@ -1,0 +1,17 @@
+{
+  "name": "gro-retargeting-segmentation-windows",
+  "displayName": "Precision Retargeting Windows and Exclusion Audiences to Save Spend (Phân khúc khung thời gian Retargeting và loại trừ tệp tiết kiệm ngân sách)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/gro-retargeting-segmentation-windows",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Precision Retargeting Windows and Exclusion Audiences to Save Spend | Phân khúc khung thời gian Retargeting và loại trừ tệp tiết kiệm ngân sách - Phân chia tệp tiếp thị lại theo độ mới",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply gro-retargeting-segmentation-windows (Phân khúc khung thời gian Retargeting và loại trừ tệp tiết kiệm ngân sách) to my current task",
+    "Validate inputs and checklist for gro-retargeting-segmentation-windows"
+  ]
+}
